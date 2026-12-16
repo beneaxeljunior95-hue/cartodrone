@@ -4,15 +4,16 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="CartoDrone : cartographie par drone d'une parcelle, fosse pédologique, analyses du sol et outil de recommandation de cultures.">
+  <meta name="description"
+    content="CartoDrone : cartographie par drone d'une parcelle, fosse pédologique, analyses du sol et outil de recommandation de cultures.">
   <title>Accueil — CartoDrone</title>
   <link rel="stylesheet" href="css/style.css">
   <script src="js/script.js" defer></script>
 </head>
 <body>
-  <header>
-    <a href="index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
+  <header class="entete">
+    <a href="index.html"><img class="logo" src="images/logo.png" width="100" height="33" alt=""></a>
+    <nav aria-label="Menu principal" class="navigations">
       <ul>
         <li><a href="index.html" aria-current="page">Accueil</a></li>
         <li><a href="pages/cartographie.html">Cartographie</a></li>
@@ -24,20 +25,82 @@
       </ul>
     </nav>
   </header>
-
   <main>
-    <h1>CartoDrone</h1>
+    <section class="image-accueil">
+      <div class="contenu">
+    <h1 class="titre">CartoDrone</h1>
+    <p>Plateforme pédagogique dédiée à la cartographie des terrains et à l'analyse des sols grâce au GPS, au drone et à la pédologie.<br>
+Elle s'adresse aux futurs élèves et aux agriculteurs pour apprendre à cartographier un terrain, <br>
+réaliser une fosse pédologique, analyser le sol et identifier les cultures adaptées à chaque parcelle.</p>
+      </div>
 
-    <!-- TODO :
-      Présentez le projet et son intérêt : à quoi sert ce site, pour qui
-      (futurs élèves du cours de pédologie, agriculteurs), ce qu'on y apprend.
-      Donnez un accès direct aux trois catégories (cartographie, fosse,
-      analyses du sol) et à l'outil de recommandation.
-    -->
+    <section class="produit-service">
+      <h2>Nos Produits et Services</h2>
+      <div class="imagecarte">
+        <div>
+          <figure>
+            <a href="pages/cartographie.html">
+              <img src="images/carto.png" width="91" height="167" alt="cartographie"></a>
+            <figcaption>Cartographie</figcaption>
+          </figure>
+        </div>
+        <div>
+          <figure>
+            <a href="pages/fosse.html">
+              <img src="images/fosse.jpeg" width="91" height="167" alt="fosse pédologique"></a>
+            <figcaption>Fosse <br>pédologique</figcaption>
+          </figure>
+        </div>
+        <div>
+          <figure>
+            <a href="pages/analyses.html">
+              <img src="images/analyse-sol.jpg" width="91" height="167" alt="analyse du sol"></a>
+            <figcaption>Analyse du sol</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+    <section>
+      <h2>Nos Cultures</h2>
+      <div>
+        <figure>
+          <img src="images/mais.webp" width="205" height="200" alt="mais">
+          <figcaption>Mais</figcaption>
+        </figure>
+        <figure>
+          <img src="images/tomate.jpg" width="205" height="200" alt="une tomate">
+          <figcaption>Tomate</figcaption>
+        </figure>
+        <figure>
+          <img src="images/gombo.jpg" width="205" height="200" alt="du gombo">
+          <figcaption>Gombo</figcaption>
+        </figure>
+        <figure>
+          <img src="images/aubergine.jpg" width="205" height="200" alt="aubergine">
+          <figcaption>Aubergine</figcaption>
+        </figure>
+        <figure>
+          <img src="images/laitue.jpg" width="205" height="200" alt="Laitue">
+          <figcaption>Laitue</figcaption>
+        </figure>
+      </div>
+    </section>
+    <div>
+      <a href="index.html"><img class="icone" src="../images/icone-haut.png" width="58" height="62" alt="icone"></a>
+    </div>
   </main>
-
-  <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+  <footer class="pied">
+    <ul>
+      <li>Service utile </li>
+      <li><a href="index.html">CartoDrone </a></li>
+      <li><a href="pages/cartographie.html">Cartographie</a></li>
+      <li><a href="pages/analyses.html">Analyses du sol</a></li>
+      <li><a href="pages/contact.html">Contactez-nous </a></li>
+      <li><a href="pages/fosse.html">Fosse pédologique</a></li>
+      <li><a href="pages/recommandation.html">Recommandation</a></li>
+      <li>&copy; Axel Junior BENE </li>
+      <li>CartoDrone · Brief 3 · Décembre 2026 ·</li>
+    </ul>
   </footer>
 </body>
 </html>
