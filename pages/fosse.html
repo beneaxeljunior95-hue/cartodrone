@@ -10,9 +10,9 @@
   <script src="../js/script.js" defer></script>
 </head>
 <body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
+  <header class="entete">
+     <a href="../index.html"><img class="logo" src="../images/logo.png" width="100" height="33" alt=""> </a>
+    <nav aria-label="Menu principal" class="navigations">
       <ul>
         <li><a href="../index.html">Accueil</a></li>
         <li><a href="cartographie.html">Cartographie</a></li>
@@ -27,17 +27,236 @@
 
   <main>
     <h1>La fosse pédologique</h1>
+     <p>les 9 étapes pour réaliser une fosse pédologique</p>
+     
+     <section>
+      <ol>
+        <li>Choix et délimitation du site</li>
+        <li>Préparation du matériel</li>
+        <li>Creusement de la fosse</li>
+        <li>Nettoyage de la paroi</li>
+        <li>Identification des horizons</li>
+        <li>Description des caractéristiques du sol</li>
+        <li>Prélèvement des échantillons</li>
+        <li>Description du profil</li>
+        <li>Rebouchage de la fosse</li>
+      </ol>
+     </section>
 
-    <!-- TODO :
-      Expliquez comment réaliser une fosse pédologique et décrivez les horizons
-      observés (profondeur, couleur, texture, structure, racines), avec vos photos,
-      votre capsule vidéo et au moins un lien vers une ressource web fiable.
-      Le détail complet va dans docs/rapport-fosse.md.
-    -->
+     <div class="video">
+            <video controls autoplay loop playsinline width="500">
+                <source  src=""  type="video/mp4">
+            </video>
+      </div>
+
+        <section>
+          <h2>Preparation de la fosse</h2>
+          <p>Choisir une zone homogène, représentative de la zone étudiée.
+Préférez un endroit ou l’enherbement est présent.
+Creuser la fosse sur au minimum 25cm (50cm idéalement), en faisant une tranchée
+et en évitant de piétiner la face qui servira à l’observation (Figure 1).<br>
+Placer la face d’observation face au soleil afin d’avoir le maximum de luminosité sur la face décrite,
+perpendiculaire au sens du travail du sol dans les sols agricoles et parallèle à la pente sur les versants.
+En forêt il faut éviter de se placer à moins d’1m des arbres.<br>
+Avant toute observation, il est nécessaire de rafraichir la face d’observation de la fosse
+en grattant légèrement la paroi à l’aide d’un couteau. Cela permet une meilleure distinction
+des différentes couches du sol que l’on appelle horizons mais aussi de la structure (agrégats).</p>
+        </section>
+
+
+
+<section>
+          <h2>Les horizons du sol : une superposition variable</h2>
+           <figure>
+          <img src="../images/fosseh2.jpg" width="205" height="200" alt="Laitue">
+          <figcaption></figcaption>
+        </figure>
+        
+ <figure>
+          <img src="../images/fosseh1.jpg" width="205" height="200" alt="Laitue">
+          <figcaption></figcaption>
+        </figure>
+
+
+         <figure>
+          <img src="../images/fosseh3.jpg" width="205" height="200" alt="Laitue">
+          <figcaption></figcaption>
+        </figure>
+
+        </section>
+<P></P>
+
+
+
+<section>
+          <h2>La couleur au nuancier Munsell : un standard universel</h2>
+          <P>La couleur est la première caractéristique décrite pour chaque horizon. Elle est notée selon le système Munsell, sous la forme HUE / VALUE / CHROMA (ex. 10YR 4/3).</P>
+
+      <p><strong>HUE
+</strong>Couleur dominante (famille jaune-rouge, notée 10YR, 7.5YR, 5YR…). Indique la nature des oxydes de fer et la matière organique.
+</p>
+ <p><strong>VALUE
+</strong>Luminosité (0 = noir, 10 = blanc). Une value basse indique une forte teneur en matière organique.
+</p>
+<p><strong>CHROMA
+</strong>Intensité de la couleur (0 = gris neutre, 8 = couleur vive). Un chroma faible (< 2) signale un milieu réducteur (hydromorphie).</P>
+</section>
+
+<div>
+          
+ <figure>
+          <img src="../images/munsell1.png" width="205" height="200" alt="Laitue">
+          <figcaption></figcaption>
+        </figure>
+
+
+         <figure>
+          <img src="../images/munsell2.png" width="205" height="200" alt="Laitue">
+          <figcaption></figcaption>
+        </figure>
+
+        <p>Le <strong>code Munsell</strong>(ou charte/nuancier de Munsell) est un système normalisé qui identifie une couleur par comparaison visuelle selon trois dimensions (Teinte, Valeur et Chromaticité)</p>
+</div>
+
+
+<section>
+  <h2>Déterminer la texture au toucher : trois classes de référence</h2>
+  <p>Test du boudin et test du ruban — méthode FAO simplifiée.</p>
+  <p><strong>Protocole :</strong> prélever une poignée de sol, éliminer les éléments > 2 mm, humidifier progressivement et malaxer jusqu'à obtention d'une pâte homogène.</p>
+
+  <div class="imagetexteure">
+  
+      <div>
+        <figure>
+    <img src="../images/munsell1.png" width="205" height="200" alt="texture-sableux">
+          <figcaption>sableux</figcaption>
+          <p><strong>●  Sensation :</strong> granuleuse, les grains sont visibles et sensibles au doigt.<br>
+<strong>●  Boudin : </strong> ne se forme pas ou se brise immédiatement.<br>
+<strong>●  Ruban :</strong>●  Ruban : impossible à former.<br>
+<strong>Comportement :</strong> drainage rapide, faible rétention d'eau et de nutriments ; sensible à la sécheresse.
+
+</p>
+        </figure>
+
+          <div>
+         <figure>
+          <img src="../images/munsell2.png" width="205" height="200" alt="texture-limoneux">
+          <figcaption>limoneux</figcaption>
+        </figure>
+        <p><strong>●  Sensation :</strong>farineuse, douce, poudreuse ; peu de grains perceptibles.<br>
+<strong>●  Boudin : </strong> se forme mais se fissure en flexion.<br>
+<strong>●  Ruban :</strong>court et fragile (1 à 2 cm).<br>
+<strong>Comportement :</strong>  bon équilibre mais sensible à la battance et à l'érosion en surface.
+</p>
+        </div>
+
+        <div>
+<figure>
+          <img src="../images/munsell2.png" width="205" height="200" alt="texture-argileux">
+          <figcaption>argileux</figcaption>
+        </figure>
+        <P><strong>●  Sensation :</strong> collante, plastique, lisse quand elle est humide.<br>
+<strong>●  Boudin :</strong> se forme et se tient sans fissure.<br>
+<strong>●  Ruban :</strong> long et flexible (> 5 cm), tenace.<br>
+<strong>Comportement :</strong> forte rétention d'eau, drainage lent, risque d'asphyxie et de retrait au séchage (fentes).
+</P>
+</div>
+  </div>
+</section>
+
+
+
+<section>
+  <h2>Quatre types de structure à reconnaître sur le terrain</h2>
+  <p>La structure se lit en prélevant un fragment et en observant sa forme d'agrégation.</p>
+  <p><strong>Méthode : </strong>extraire un fragment de sol intact de la paroi. Observer sans l'écraser : la forme des agrégats naturels révèle le type de structure.
+</p>
+
+<div>
+  
+  <div>
+  <figure>
+          <img src="../images/munsell1.png" width="205" height="200" alt="GRUMELEUSE">
+          <figcaption>GRUMELEUSE
+</figcaption>
+        </figure>
+        <P>Agrégats arrondis, poreux, de petite taille (1 à 10 mm), aspect « miettes de pain ».
+</P>
+</div>
+        <div>
+         <figure>
+          <img src="../images/munsell2.png" width="205" height="200" alt="POLYÉDRIQUE">
+          <figcaption>POLYÉDRIQUE</figcaption>
+        </figure>
+        <p>Agrégats à faces anguleuses, irréguliers, de taille moyenne (10 à 50 mm).
+</p>
+        </div>
+       
+        <div>
+        <figure>
+          <img src="../images/munsell1.png" width="205" height="200" alt="PRISMATIQUE">
+          <figcaption>PRISMATIQUE</figcaption>
+          <p>Agrégats verticaux allongés, à faces planes, séparés par des fentes verticales.</p>
+        </figure>
+        <div>
+
+         <figure>
+          <img src="../images/munsell2.png" width="205" height="200" alt="MASSIVE">
+          <figcaption>MASSIVE</figcaption>
+        </figure>
+        <P>Aucune structure individualisée ; le sol apparaît continu, compact, sans agrégats.</P>
+        </div>
+</div>
+</section>
+
+<section>
+  <h2>Racines</h2>
+  <figure>
+          <img src="../images/racine.png" width="205" height="200" alt="racine">
+          <figcaption>racine</figcaption>
+        </figure>
+
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<P>Cliquez sur le lien pour en savoir plus</P>
+<P>https://www.fao.org/fishery/static/FAO_Training/FAO_Training/General/x6706f/x6706f02.htm</P>
+
+
+<div>
+  <a href="fosse.html"><img class="icone" src="../images/icone-haut.png" width="58" height="62"  alt="icone">
+    </a>
+</div>
   </main>
 
-  <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+  <footer class="pied">
+    <ul>
+      <li>Service utile </li>
+        <li><a href="index.html">CartoDrone </a></li>
+        <li><a href="pages/cartographie.html">Cartographie</a></li>
+        <li><a href="pages/analyses.html">Analyses du sol</a></li>
+         <li><a href="pages/contact.html">Contactez-nous </a></li>
+        <li><a href="pages/fosse.html">Fosse pédologique</a></li>
+        <li><a href="pages/recommandation.html">Recommandation</a></li>
+        <li>&copy;Axel Junior BENE </li>
+         <li>CartoDrone · Brief 3 · Décembre 2026 ·</li>
+      </ul>
   </footer>
 </body>
 </html>
