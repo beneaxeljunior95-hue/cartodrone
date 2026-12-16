@@ -10,9 +10,10 @@
   <script src="../js/script.js" defer></script>
 </head>
 <body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
+  <header class="entete">
+      <a href="../index.html"><img class="logo" src="../images/logo.png" width="100" heigth="33"alt=""></a>
+
+    <nav aria-label="Menu principal" class="navigations">
       <ul>
         <li><a href="../index.html">Accueil</a></li>
         <li><a href="cartographie.html">Cartographie</a></li>
@@ -26,7 +27,60 @@
   </header>
 
   <main>
-    <h1>Contact</h1>
+    <!-- ===== Formulaire ===== -->
+    <h1>Contactez notre équipe</h1>
+    <P>une question sur votre sol ou une culture ? Nous sommes a votre écoute. </P>
+<form class="question" id="formulaire-question" action="/envoyer-question" method="post">
+    <label for="Nom et prenom">Nom et prénom :</label>
+    <input type="text" id="Nom et prenom" name="Nom et prenom" required>
+    <p class="confirmation" id="confirmation" aria-live="polite"></p>
+  
+
+<label for="Adress e-mail">Adress e-mail :</label>
+    <input type="text" id="Adress e-mail" name="Adress e-mail" required>
+    <p class="confirmation" id="confirmation" aria-live="polite"></p>
+
+<label for="Adress e-mail">Adress e-mail :</label>
+    <input type="text" id="Adress e-mail" name="Adress e-mail" required>
+    <p class="confirmation" id="confirmation" aria-live="polite"></p>
+    
+<label for="Numéro  de téléphone">Numéro  de téléphone :</label>
+    <input type="text" id="Numéro  de téléphone" name="Numéro  de téléphone" required>
+    <p class="confirmation" id="confirmation" aria-live="polite"></p>
+<p>Information sur  votre demande</p>
+
+<label for="Votre profil">Votre profil :</label>
+    <input type="text" id="Votre profil" name="Votre profil" required>
+    <p class="confirmation" id="confirmation" aria-live="polite"></p>
+
+    <label for="Objet de la demande">Objet de la demande :</label>
+    <input type="text" id="Objet de la demande" name="Objet de la demande" required>
+    <p class="confirmation" id="confirmation" aria-live="polite"></p>
+
+
+    <label for="Culture concernée">Culture concernée :</label>
+    <input type="text" id="Culture concernée" name="Culture concernée" required>
+    <p class="confirmation" id="confirmation" aria-live="polite"></p>
+
+    <label for="Localisation de votre exploitation">Localisation de votre exploitation :</label>
+    <input type="text" id="Localisation de votre exploitation" name="Localisation de votre exploitation" required>
+    <p class="confirmation" id="confirmation" aria-live="polite"></p>
+
+    <label for="Votre message">Votre message :</label>
+    <input type="text" id="Votre message" name="Votre message" required>
+    <p class="confirmation" id="confirmation" aria-live="polite"></p>
+
+      </form>
+    
+  
+<button>Soumettre</button>
+
+<div>
+  <a href="contact.html"><img class="icone" src="../images/icone-haut.png" width="58" heigth="62" alt="">
+    </a>
+</div>
+
+
 
     <!-- TODO :
       Formulaire de contact amélioré : en plus du nom, de l'e-mail et du message,
@@ -36,8 +90,18 @@
     -->
   </main>
 
-  <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+  <footer class="pied">
+    <ul>
+      <li>Service utile </li>
+        <li><a href="index.html">CartoDrone </a></li>
+        <li><a href="pages/cartographie.html">Cartographie</a></li>
+        <li><a href="pages/analyses.html">Analyses du sol</a></li>
+         <li><a href="pages/contact.html">Contactez-nous </a></li>
+        <li><a href="pages/fosse.html">Fosse pédologique</a></li>
+        <li><a href="pages/recommandation.html">Recommandation</a></li>
+        <li>&copy;Axel Junior BENE </li>
+         <li>CartoDrone · Brief 3 · Décembre 2026 ·</li>
+      </ul>
   </footer>
 </body>
 </html>
