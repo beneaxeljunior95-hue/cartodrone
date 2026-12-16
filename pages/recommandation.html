@@ -11,9 +11,9 @@
   <script src="../js/script.js" defer></script>
 </head>
 <body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
+  <header class="entete">
+      <a href="../index.html"><img class="logo" src="../images/logo.png" width="100" height="33" alt=""> </a>
+    <nav aria-label="Menu principal" class="navigations">
       <ul>
         <li><a href="../index.html">Accueil</a></li>
         <li><a href="cartographie.html">Cartographie</a></li>
@@ -25,21 +25,36 @@
       </ul>
     </nav>
   </header>
-
   <main>
     <h1>Outil de recommandation de cultures</h1>
+    <p><strong>  Choisissez  une culture </strong></p>
 
-    <!-- TODO :
-      L'utilisateur choisit une culture. La page lui indique :
-      - si la culture peut réussir ou non dans les conditions actuelles du sol ;
-      - les quantités de chaque élément à ajouter (par hectare et pour la parcelle).
-      Les données sont dans js/donnees.js (chargé avant script.js, voir le <head>),
-      la logique dans js/script.js, section OUTIL DE RECOMMANDATION.
-    -->
+    <h2>Résultat</h2>
+     Azote (N) :            kg/ha <br>
+     Phosphore (P) :        kg/ha<br>
+     Potassium (K) :        kg/ha<br>
+     Matière organique :      %<br>
+     Texture :              sans unité<br>
+     pH du sol :            sans unité<br>
+
+     <p>Votre  culture peut réussir  dans les conditions actuelles du sol</p>
+     <div>
+  <a href="recommandation.html"><img class="icone" src="../images/icone-haut.png" width="58" height="62" alt="">
+    </a>
+</div>
   </main>
-
-  <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+  <footer class="pied">
+    <ul>
+      <li>Service utile </li>
+        <li><a href="index.html">CartoDrone </a></li>
+        <li><a href="pages/cartographie.html">Cartographie</a></li>
+        <li><a href="pages/analyses.html">Analyses du sol</a></li>
+         <li><a href="pages/contact.html">Contactez-nous </a></li>
+        <li><a href="pages/fosse.html">Fosse pédologique</a></li>
+        <li><a href="pages/recommandation.html">Recommandation</a></li>
+        <li>&copy;Axel Junior BENE </li>
+         <li>CartoDrone · Brief 3 · Décembre 2026 ·</li>
+      </ul>
   </footer>
 </body>
 </html>
