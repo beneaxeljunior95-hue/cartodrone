@@ -1,60 +1,94 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="Choisissez une culture : l'outil indique si elle peut réussir sur ce sol et quelles quantités d'éléments ajouter.">
+  <meta name="description"
+    content="Choisissez une culture : l'outil indique si elle peut réussir sur ce sol et quelles quantités d'éléments ajouter.">
   <title>Recommandation — CartoDrone</title>
   <link rel="stylesheet" href="../css/style.css">
   <script src="../js/donnees.js" defer></script>
   <script src="../js/script.js" defer></script>
 </head>
+
 <body>
   <header class="entete">
-      <a href="../index.html"><img class="logo" src="../images/logo.png" width="100" height="33" alt=""> </a>
+    <a href="../index.html"><img class="logo" src="../images/logo.png" width="120" height="40" alt="logo"></a>
+    <!--Menu burger-->
+    <button class="burger" type="button" aria-label="ouvrir le menu" aria-expanded="false"
+      aria-controls="menu-principal">
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="sr-only"><img src="../images/menuburger.png" width="55" height="55" alt="icone-burger"></a></span>
+    </button>
     <nav aria-label="Menu principal" class="navigations">
       <ul>
-        <li><a href="../index.html">Accueil</a></li>
-        <li><a href="cartographie.html">Cartographie</a></li>
-        <li><a href="fosse.html">Fosse pédologique</a></li>
-        <li><a href="analyses.html">Analyses du sol</a></li>
-        <li><a href="recommandation.html" aria-current="page">Recommandation</a></li>
-        <li><a href="a-propos.html">À propos</a></li>
-        <li><a href="contact.html">Contact</a></li>
+        <li><a class="bouton-nav" href="../index.html">Accueil</a></li>
+        <li><a class="bouton-nav" href="cartographie.html">Cartographie</a></li>
+        <li><a class="bouton-nav" href="fosse.html">Fosse pédologique</a></li>
+        <li><a class="bouton-nav" href="analyses.html">Analyses du sol</a></li>
+        <li><a class="bouton-nav actif" href="recommandation.html" aria-current="page">Recommandation</a></li>
+        <li><a class="bouton-nav" href="a-propos.html">À propos</a></li>
+        <li><a class="bouton-nav" href="contact.html">Contact</a></li>
       </ul>
     </nav>
   </header>
   <main>
+    </section>
     <h1>Outil de recommandation de cultures</h1>
-    <p><strong>  Choisissez  une culture </strong></p>
-
-    <h2>Résultat</h2>
-     Azote (N) :            kg/ha <br>
-     Phosphore (P) :        kg/ha<br>
-     Potassium (K) :        kg/ha<br>
-     Matière organique :      %<br>
-     Texture :              sans unité<br>
-     pH du sol :            sans unité<br>
-
-     <p>Votre  culture peut réussir  dans les conditions actuelles du sol</p>
-     <div>
-  <a href="recommandation.html"><img class="icone" src="../images/icone-haut.png" width="58" height="62" alt="">
+    <div class="titre_recommandation">
+      <h1>Quelle culture pour votre sol ?</h1>
+    </div>
+    <div class="blocs_outil">
+      <article class="bloc_outil">
+        <p class="intro_recommandation">Choississez une culture et l'outil vous dira si elle peut réussir dans ce sol en
+          fonction des besoins de la culture et ce qu'il faut apporter</p>
+        <label for="choix_culture">Choisissez une culture</label>
+        <select class="choix_culture">
+          <option value="">Choisissez une culture</option>
+          <option value="mais">Maïs</option>
+          <option value="tomate">Tomate</option>
+          <option value="gombo">Gombo</option>
+          <option value="aubergine">Aubergine</option>
+          <option value="laitue">Laitue</option>
+        </select>
+        <p>Résultat de votre choix</p>
+        <p class="verdict">Exemple: le maïs est adapté</p>
+        <div class="nutriments">
+          <p>La quantité de nutriments dont votre culture a besoin pour mieux produire</p>
+          <section class="nutriments1">
+            <p>Nutriments</p>
+            <div>
+              <p>Azote</p>
+            </div>
+            <div>
+              <p>Phosphore</p>
+            </div>
+            <div>
+              <p>Potassium</p>
+              <div>
+                <p>Urée</p>
+              </div>
+            </div>
+        </div>
+        </section>
+        <section class="quantite">
+          <p>Quantité de nutriments</p>
+        </section>
+      </article>
+    </div>
+    <a href="recommandation.html"><img class="icone" src="../images/icone-haut.png" width="58" height="62" alt="">
     </a>
-</div>
+    </div>
   </main>
-  <footer class="pied">
-    <ul>
-      <li>Service utile </li>
-        <li><a href="index.html">CartoDrone </a></li>
-        <li><a href="pages/cartographie.html">Cartographie</a></li>
-        <li><a href="pages/analyses.html">Analyses du sol</a></li>
-         <li><a href="pages/contact.html">Contactez-nous </a></li>
-        <li><a href="pages/fosse.html">Fosse pédologique</a></li>
-        <li><a href="pages/recommandation.html">Recommandation</a></li>
-        <li>&copy;Axel Junior BENE </li>
-         <li>CartoDrone · Brief 3 · Décembre 2026 ·</li>
-      </ul>
+  <footer>
+    <div class="pied">
+      <p>CartoDrone · Brief 3 · Décembre 2026 · &copy; Axel Junior BENE </p>
+    </div>
   </footer>
 </body>
+
 </html>
