@@ -1,69 +1,69 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="Résultats et interprétation des analyses physico-chimiques du sol de la parcelle : pH, azote, phosphore, potassium, matière organique.">
+  <meta name="description"
+    content="Résultats et interprétation des analyses physico-chimiques du sol de la parcelle : pH, azote, phosphore, potassium, matière organique.">
   <title>Analyses du sol — CartoDrone</title>
   <link rel="stylesheet" href="../css/style.css">
   <script src="../js/script.js" defer></script>
 </head>
+
 <body>
   <header class="entete">
-      <a href="../index.html"><img class="logo" src="../images/logo.png" width="100" heigth="33" alt=""></a>
+    <a href="../index.html"><img class="logo" src="../images/logo.png" width="120" height="40" alt="logo"></a>
+    <!--Menu burger-->
+    <button class="burger" type="button" aria-label="ouvrir le menu" aria-expanded="false"
+      aria-controls="menu-principal">
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="sr-only"><img src="../images/menuburger.png" width="55" height="55" alt="icone-burger"></a></span>
+    </button>
     <nav aria-label="Menu principal" class="navigations">
       <ul>
-        <li><a href="../index.html">Accueil</a></li>
-        <li><a href="cartographie.html">Cartographie</a></li>
-        <li><a href="fosse.html">Fosse pédologique</a></li>
-        <li><a href="analyses.html" aria-current="page">Analyses du sol</a></li>
-        <li><a href="recommandation.html">Recommandation</a></li>
-        <li><a href="a-propos.html">À propos</a></li>
-        <li><a href="contact.html">Contact</a></li>
+        <li><a class="bouton-nav" href="../index.html">Accueil</a></li>
+        <li><a class="bouton-nav" href="cartographie.html">Cartographie</a></li>
+        <li><a class="bouton-nav" href="fosse.html">Fosse pédologique</a></li>
+        <li><a class="bouton-nav actif" href="analyses.html" aria-current="page">Analyses du sol</a></li>
+        <li><a class="bouton-nav" href="recommandation.html">Recommandation</a></li>
+        <li><a class="bouton-nav" href="a-propos.html">À propos</a></li>
+        <li><a class="bouton-nav" href="contact.html">Contact</a></li>
       </ul>
     </nav>
   </header>
 
   <main>
-    <h1>Analyses du sol</h1>
-    <p>L'analyse du sol consiste à étudier les propriétés physiques, chimiques et biologiques d'un échantillon de sol afin de déterminer sa qualité, <br>
-      sa fertilité et son aptitude à accueillir une culture agricole.</p>
+    <section class="analyse-sol">
+      <h1>Analyses du sol</h1>
+      <p>L'<strong>analyse du sol </strong>consiste à étudier les propriétés physiques, chimiques et biologiques d'un
+        échantillon de sol afin de déterminer sa qualité, <br>
+        sa fertilité et son aptitude à accueillir une culture agricole.</p>
+    </section>
 
-  <section>
-    <h2>analyses physico-chimiques de nos échantillons</h2>
-      <p><strong>méthode :</strong></p>
+    <section class="physico-chimiques">
+      <h2>analyses physico-chimiques de nos échantillons</h2>
+      <h3>Méthode :</h3>
       <P></P>
-    <p><strong>résultats:</strong></p>
-    <P></P>
-    <p><strong>interprétation</strong></p>
-    <P></P>
+      <h3>Résultats:</h3>
+      <P></P>
+      <h3>Interprétation:</h3>
+      <P></P>
+    </section>
 
-
-    <div>
-  <a href="analyses.html"><img class="icone" src="../images/icone-haut.png" width="58" heigth="62" alt="">
-    </a>
-</div>
-
-    <!-- TODO :
-      Présentez les analyses physico-chimiques de vos échantillons (pH, azote,
-      phosphore, potassium, matière organique…) : méthode, résultats, interprétation.
-      Ajoutez au moins un lien vers une ressource web fiable.
-      Ces résultats sont aussi ceux de analyseSol dans js/donnees.js.
-    -->
+    <div class="icone">
+      <a href="analyses.html"><img class="icone" src="../images/icone-haut.png" width="58" heigth="62" alt="">
+      </a>
+    </div>
   </main>
-<footer class="pied">
-    <ul>
-      <li>Service utile </li>
-        <li><a href="index.html">CartoDrone </a></li>
-        <li><a href="pages/cartographie.html">Cartographie</a></li>
-        <li><a href="pages/analyses.html">Analyses du sol</a></li>
-         <li><a href="pages/contact.html">Contactez-nous </a></li>
-        <li><a href="pages/fosse.html">Fosse pédologique</a></li>
-        <li><a href="pages/recommandation.html">Recommandation</a></li>
-        <li>&copy;Axel Junior BENE </li>
-         <li>CartoDrone · Brief 3 · Décembre 2026 ·</li>
-      </ul>
+  <footer>
+    <div class="pied">
+      <p>CartoDrone · Brief 3 · Décembre 2026 · &copy; Axel Junior BENE </p>
+    </div>
   </footer>
 </body>
+
 </html>
