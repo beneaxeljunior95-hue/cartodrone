@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,93 +10,111 @@
   <link rel="stylesheet" href="../css/style.css">
   <script src="../js/script.js" defer></script>
 </head>
+
 <body>
   <header class="entete">
-      <a href="../index.html"><img class="logo" src="../images/logo.png" width="100" heigth="33" alt=""></a>
+    <a href="../index.html"><img class="logo" src="../images/logo.png" width="120" height="40" alt="logo"></a>
+    <!--Menu burger-->
+    <button class="burger" type="button" aria-label="ouvrir le menu" aria-expanded="false"
+      aria-controls="menu-principal">
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="sr-only"><img src="../images/menuburger.png" width="55" height="55" alt="icone-burger"></a></span>
+    </button>
     <nav aria-label="Menu principal" class="navigations">
       <ul>
-        <li><a href="../index.html">Accueil</a></li>
-        <li><a href="cartographie.html">Cartographie</a></li>
-        <li><a href="fosse.html">Fosse pédologique</a></li>
-        <li><a href="analyses.html">Analyses du sol</a></li>
-        <li><a href="recommandation.html">Recommandation</a></li>
-        <li><a href="a-propos.html" aria-current="page">À propos</a></li>
-        <li><a href="contact.html">Contact</a></li>
+        <li><a class="bouton-nav" href="../index.html">Accueil</a></li>
+        <li><a class="bouton-nav" href="cartographie.html">Cartographie</a></li>
+        <li><a class="bouton-nav" href="fosse.html">Fosse pédologique</a></li>
+        <li><a class="bouton-nav" href="analyses.html">Analyses du sol</a></li>
+        <li><a class="bouton-nav" href="recommandation.html">Recommandation</a></li>
+        <li><a class="bouton-nav actif" href="a-propos.html" aria-current="page">À propos</a></li>
+        <li><a class="bouton-nav" href="contact.html">Contact</a></li>
       </ul>
     </nav>
   </header>
 
   <main>
-    <div>
-    <h1>À propos de CartoDrone</h1>
-    <p>Cartographier un terrain par drone et GPS, lire le sol grâce à une fosse pédologique, <br>
-      puis transformer ces résultats en recommandations pour les agriculteurs.</p>
-   </div>
+    <div class="a-proposdebut">
+      <h1>À propos de CartoDrone</h1>
+      <p>Cartographier un terrain par drone et GPS, lire le sol grâce à une fosse pédologique, <br>
+        puis transformer ces résultats en recommandations pour les agriculteurs.</p>
+    </div>
 
-    <h2>Qui sommes-nous?</h2>
-    <p>Je suis  Axel Junior BENE. titulaire d'un Master 2 en Géosciences et Environnement, spécialité Hydrologie, de l'Université Nangui Abrogoua (Abidjan, Côte d'Ivoire), et je poursuis aujourd'hui une formation en Agriculture numérique à la Digital Farming School.
-Mon parcours m'a appris à lire un territoire : ses pentes, son eau, ses sols. CartoDrone est l'occasion de relier cette expérience aux outils modernes de l'agriculture : le drone, le GPS et la donnée.</p>
- 
-<h2>Contexte du projet</h2>
-<p>CartoDrone est un projet pédagogique réalisé dans le cadre de la Digital Farming School. En tant que  développeur débutant et apprentis agronome : ce site est ma façon de partager ce que nous apprenons.
-Il s'adresse aux futurs élèves du cours, mais aussi aux agriculteurs curieux de mieux connaître leur parcelle.</p>
-<h2>Ce que vous apprendrez ici</h2>
+    <div class="sommes-nous">
+      <h2>Qui sommes-nous?</h2>
+      <p>Je suis Axel Junior BENE. titulaire d'un Master 2 en Géosciences et Environnement, spécialité Hydrologie, de
+        l'Université Nangui Abrogoua (Abidjan, Côte d'Ivoire), et je poursuis aujourd'hui une formation en Agriculture
+        numérique à la Digital Farming School.
+        Mon parcours m'a appris à lire un territoire : ses pentes, son eau, ses sols. CartoDrone est l'occasion de
+        relier cette expérience aux outils modernes de l'agriculture : le drone, le GPS et la donnée.</p>
+    </div>
+    <div class="sommes-nous">
+      <h2>Contexte du projet</h2>
+      <p>CartoDrone est un projet pédagogique réalisé dans le cadre de la Digital Farming School. En tant que
+        développeur débutant et apprentis agronome : ce site est ma façon de partager ce que nous apprenons.
+        Il s'adresse aux futurs élèves du cours, mais aussi aux agriculteurs curieux de mieux connaître leur parcelle.
+      </p>
+    </div>
 
-<div>
-<h3>🛰️ Cartographier par drone</h3>
-<p>Comment un drone et un GPS permettent de dessiner précisément le relief et les limites d'un terrain.</p>
-</div>
+    <section class="apprentissage"></section>
+    <h2 class="apprendre-titre">Ce que vous apprendrez ici</h2>
 
-<div>
-  <h3>⛏️ Lire une fosse pédologique</h3>
-  <p>Comment ouvrir une fosse, identifier les horizons du sol et interpréter ce qu'ils révèlent.</p>
-</div>
+    <div class="grille-apprentissage">
+      <div class="carte-apprentissage">
+        <h3>🛰️ Cartographier par drone</h3>
+        <p>Comment un drone et un GPS permettent de dessiner précisément le relief et les limites d'un terrain.</p>
+      </div>
 
-<div>
-  <h3>🧪 Exploiter les analyses</h3>
-  <p>Comment les analyses physico-chimiques d'échantillons de sol complètent ce que l'on observe sur le terrain.</p>
-</div>
+      <div class="carte-apprentissage">
+        <h3>⛏️ Lire une fosse pédologique</h3>
+        <p>Comment ouvrir une fosse, identifier les horizons du sol et interpréter ce qu'ils révèlent.</p>
+      </div>
 
-
-<div>
-  <h3>🌱 Recommander</h3>
-  <p>Comment passer des résultats à des conseils concrets pour les agriculteurs.</p>
-</div>
-
-<h2>Les partenaires du terrain</h2>
-<p></p>
-
-
-<h2>les sources de  données et crédits</h2>
-
-
+      <div class="carte-apprentissage">
+        <h3>🧪 Exploiter les analyses</h3>
+        <p>Comment les analyses physico-chimiques d'échantillons de sol complètent ce que l'on observe sur le terrain.
+        </p>
+      </div>
 
 
+      <div class="carte-apprentissage">
+        <h3>🌱 Recommander</h3>
+        <p>Comment passer des résultats à des conseils concrets pour les agriculteurs.</p>
+      </div>
+    </div>
+    </section>
 
-<div>
-  <a href="a-propos.html"><img class="icone" src="../images/icone-haut.png" width="58" heigth="62" alt="">
-    </a>
-</div>
+    <section class="partenaire">
+      <h2>Les partenaires du terrain</h2>
+      <p>👤 Assie Konan Cedric Bertrand<br>
+        👤 Djongon Junior <br>
+        👤 Kakeu Zran Bruce <br>
+        👤 Konate Kaba <br>
+        👤 Kroman Jibhar Samuel <br>
+        👤 Lohouin Lou Freshnelle Marie Joviale <br></p>
+    </section>
 
-    <!-- TODO :
-      Présentez-vous, le contexte du projet (formation, cours de pédologie),
-      les partenaires du terrain, les sources de vos données et les crédits
-      des images et des vidéos.
-    -->
+    <section class="partenaire">
+      <h2>les sources de données et crédits</h2>
+      <p>- FAO – Soil and Water : texture et structure des sols.<br>
+- Danforth Center – Soil Texture (PDF) : illustrations des textures sableuse, limoneuse et argileuse.<br>
+- Colorado State University – Estimating Soil Texture : identification des textures.<br>
+- Wikimedia Commons – Échantillons de sols : photographie comparative de plusieurs textures.</p>
+    </section>
+
+
+    <div class="icone">
+      <a href="a-propos.html"><img class="icone" src="../images/icone-haut.png" width="58" heigth="62" alt="">
+      </a>
+    </div>
   </main>
-
- <footer class="pied">
-    <ul>
-      <li>Service utile </li>
-        <li><a href="index.html">CartoDrone </a></li>
-        <li><a href="pages/cartographie.html">Cartographie</a></li>
-        <li><a href="pages/analyses.html">Analyses du sol</a></li>
-         <li><a href="pages/contact.html">Contactez-nous </a></li>
-        <li><a href="pages/fosse.html">Fosse pédologique</a></li>
-        <li><a href="pages/recommandation.html">Recommandation</a></li>
-        <li>&copy;Axel Junior BENE </li>
-         <li>CartoDrone · Brief 3 · Décembre 2026 ·</li>
-      </ul>
+  <footer>
+    <div class="pied">
+      <p>CartoDrone · Brief 3 · Décembre 2026 · &copy; Axel Junior BENE </p>
+    </div>
   </footer>
 </body>
+
 </html>
