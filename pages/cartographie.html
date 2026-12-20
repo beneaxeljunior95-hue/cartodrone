@@ -1,126 +1,139 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="Cartographier une parcelle agricole avec un drone et un GPS : planification de la mission, collecte et traitement des données.">
+  <meta name="description"
+    content="Cartographier une parcelle agricole avec un drone et un GPS : planification de la mission, collecte et traitement des données.">
   <title>Cartographie — CartoDrone</title>
   <link rel="stylesheet" href="../css/style.css">
   <script src="../js/script.js" defer></script>
 </head>
+
 <body>
   <header class="entete">
-      <a href="../index.html"><img class="logo" src="../images/logo.png" width="100" heigth="33"alt=""></a>
+    <a href="../index.html"><img class="logo" src="../images/logo.png" width="120" height="40" alt="logo"></a>
+    <!--Menu burger-->
+    <button class="burger" type="button" aria-label="ouvrir le menu" aria-expanded="false"
+      aria-controls="menu-principal">
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="sr-only"><img src="../images/menuburger.png" width="55" height="55" alt="icone-burger"></a></span>
+    </button>
     <nav aria-label="Menu principal" class="navigations">
       <ul>
-        <li><a href="../index.html">Accueil</a></li>
-        <li><a href="cartographie.html" aria-current="page">Cartographie</a></li>
-        <li><a href="fosse.html">Fosse pédologique</a></li>
-        <li><a href="analyses.html">Analyses du sol</a></li>
-        <li><a href="recommandation.html">Recommandation</a></li>
-        <li><a href="a-propos.html">À propos</a></li>
-        <li><a href="contact.html">Contact</a></li>
+        <li><a class="bouton-nav" href="../index.html">Accueil</a></li>
+        <li><a class="bouton-nav actif" href="cartographie.html" aria-current="page">Cartographie</a></li>
+        <li><a class="bouton-nav" href="fosse.html">Fosse pédologique</a></li>
+        <li><a class="bouton-nav" href="analyses.html">Analyses du sol</a></li>
+        <li><a class="bouton-nav" href="recommandation.html">Recommandation</a></li>
+        <li><a class="bouton-nav" href="a-propos.html">À propos</a></li>
+        <li><a class="bouton-nav" href="contact.html">Contact</a></li>
       </ul>
     </nav>
   </header>
 
   <main>
-    <h1>Cartographie de la parcelle par drone</h1>
-     <p>comment  cartographiée une parcelle  avec un drone et un GPS</p>
-     <figure>
-      <img src="../images/mission.jpeg" width="91" alt="planification">
-      <figcaption>Planification de la mission</figcaption>
-   </figure>
+    <section>
+      <div class="cartographie-section">
+        <h1>Cartographie</h1>
+        <p class="sous-titre">comment cartographiée une parcelle avec un drone et un GPS</p>
 
-   <figure>
-      <img src="../images/collecte.jpeg" width="91" alt="collecte de données par drone">
-      <figcaption>Collecte</figcaption>
-   </figure>
+        <div class="etape-grille">
+          <figure class="etape">
+            <img src="../images/mission.jpeg" alt="planification">
+            <figcaption>Planification de la mission</figcaption>
+          </figure>
 
-   <figure>
-      <img src="../images/traitement.webp" width="91" alt="traitement des données">
-      <figcaption>Traitement</figcaption>
-   </figure>
+          <figure class="etape">
+            <img src="../images/collecte.jpeg" alt="collecte de données par drone">
+            <figcaption>Collecte</figcaption>
+          </figure>
 
-   <p>Consulter les textes réglementaires sur les drones </p>
-   <p>https://droneacademie.ci/reglementation/exploitation-drone</p>
-
-   <figure>
-      <img src="../images/drone.png" width="300" alt="drone">
-   </figure>
-   <section>
-    <h2>Planification de la mission</h2>
-    <p>Pour cartographier avec un drone, planifiez une mission automatique en waypoints avec 80 % de recouvrement frontal et 70 % latéral. <br>
-      Prévoyez un grand capteur, un gimbal 3 axes et une autonomie suffisante : <br>
-      50 ha à 120 m demandent 25 à 35 minutes de vol. Des points de contrôle au sol (GCP) ramènent la précision d'environ 10 cm à 2-3 cm.</p>
-   </section>
-
-   <section>
-    <h2>Collecte des données</h2>
-    <p>La collecte des données a été effectuée à l'aide d'un drone et d'un GPS.<br>
-       Le drone a été utilisé pour réaliser des prises de vues<br>
-      aériennes de la parcelle, tandis que le GPS a permis de relever les coordonnées géographiques des différents points de repère et des limites de la zone étudiée.</p>
-      <figure>
-      <img src="../images/gps.jpg" width="300" alt="gps">
-      <figcaption>GPS</figcaption>
-   </figure>
-   </div>
-
-       <div class="video">
-            <video controls autoplay loop playsinline width="500">
-                <source  src= type="video/mp4">
-            </video>
-            <p></p>
+          <figure class="etape">
+            <img src="../images/traitement.webp" alt="traitement des données">
+            <figcaption>Traitement</figcaption>
+          </figure>
+          <p class="reglementation">
+            <a href="https://droneacademie.ci/reglementation/exploitation-drone">Réglementation des drones en Côte
+              d'Ivoire</a>
+          </p>
         </div>
-   </section>
-
-<section>
-    <h2>Traitement des donnes</h2>
-   <img src="../images/cartographie.jpg" width="300" alt="gps">
-   </figure>
-   </section>
+    </section>
 
 
-   <section>
-    <h2>Réalisation de la carte</h2>
-    <p>À partir des observations de terrain, des photographies aériennes et <br>
-      des coordonnées GPS recueillies, la représentation de la parcelle a été réalisée manuellement.<br>
-     Les différents points relevés ont permis de reporter les limites de la parcelle et de représenter sa configuration spatiale.</p>
-   </section>
+    <figure class="image2">
+      <img src="../images/drone.png" alt="drone">
+    </figure>
+    <section>
+      <h2 class="section-mission">Planification de la mission</h2>
+      <p class="section-mission">Pour cartographier avec un drone, planifiez une mission automatique en waypoints avec
+        80 % de recouvrement frontal et 70 % latéral. <br>
+        Prévoyez un grand capteur, un gimbal 3 axes et une autonomie suffisante : <br>
+        50 ha à 120 m demandent 25 à 35 minutes de vol. Des points de contrôle au sol (GCP) ramènent la précision
+        d'environ 10 cm à 2-3 cm.</p>
+    </section>
 
-   <div>
-  <figure>
-      <img src="../images/gps.jpg" width="300" alt="gps">
-      <figcaption></figcaption>
-   </figure>
-   
+    <section>
+      <h2 class="section-collecte">Collecte des données</h2>
+      <p class="section-collecte">La collecte des données a été effectuée à l'aide d'un drone et d'un GPS.<br>
+        Le drone a été utilisé pour réaliser des prises de vues<br>
+        aériennes de la parcelle, tandis que le GPS a permis de relever les coordonnées géographiques des différents
+        points de repère et des limites de la zone étudiée.</p>
+      <div class="image-video-carto">
+        <div>
+          <figure>
+            <img src="../images/gps.jpg" width="300" alt="gps">
+            <figcaption>GPS</figcaption>
+          </figure>
+        </div>
 
-<div>
-  <a href="cartographie.html"><img class="icone" src="../images/icone-haut.png" width="58" heigth="62" alt="">
-    </a>
-</div>
+        <div class="video">
+          <video controls autoplay loop playsinline muted width="500" height="300">
+            <source src="../videos/video-drone.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+    </section>
 
-    <!-- TODO :
-      Expliquez comment la parcelle a été cartographiée avec un drone et un GPS :
-      planification de la mission, collecte, traitement, carte obtenue et surface.
-      Ajoutez votre capsule vidéo et au moins un lien vers une ressource web fiable.
-      Le détail complet va dans docs/rapport-cartographie.md.
-    -->
+    <section>
+      <h2 class="section-traitement">Traitement des donnes</h2>
+      <figure class="gps">
+        <img src="../images/cartographie.jpg" width="1267" height="406" alt="gps">
+      </figure>
+    </section>
+
+
+    <section>
+      <h2 class="section-realisation">Réalisation de la carte</h2>
+      <p class="section-realisation">À partir des observations de terrain, des photographies aériennes et <br>
+        des coordonnées GPS recueillies, la représentation de la parcelle a été réalisée manuellement.<br>
+        Les différents points relevés ont permis de reporter les limites de la parcelle et de représenter sa
+        configuration spatiale.</p>
+    </section>
+
+    <div>
+      <figure class="gps">
+        <img src="../images/cartedfs.jpg" width="300" alt="gps">
+        <figcaption></figcaption>
+      </figure>
+
+
+      <div class="icone">
+        <a href="cartographie.html"><img class="icone" src="../images/icone-haut.png" width="58" heigth="62" alt="">
+        </a>
+      </div>
+
   </main>
 
-  <footer class="pied">
-    <ul>
-      <li>Service utile </li>
-        <li><a href="index.html">CartoDrone </a></li>
-        <li><a href="pages/cartographie.html">Cartographie</a></li>
-        <li><a href="pages/analyses.html">Analyses du sol</a></li>
-         <li><a href="pages/contact.html">Contactez-nous </a></li>
-        <li><a href="pages/fosse.html">Fosse pédologique</a></li>
-        <li><a href="pages/recommandation.html">Recommandation</a></li>
-        <li>&copy;Axel Junior BENE </li>
-         <li>CartoDrone · Brief 3 · Décembre 2026 ·</li>
-      </ul>
+  <footer>
+    <div class="pied">
+      <p>CartoDrone · Brief 3 · Décembre 2026 · &copy; Axel Junior BENE </p>
+    </div>
   </footer>
 </body>
+
 </html>
