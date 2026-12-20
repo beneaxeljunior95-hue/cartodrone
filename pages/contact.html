@@ -1,107 +1,146 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="Contactez l'auteur du projet CartoDrone pour une question ou une demande de conseil.">
+  <meta name="description"
+    content="Contactez l'auteur du projet CartoDrone pour une question ou une demande de conseil.">
   <title>Contact — CartoDrone</title>
   <link rel="stylesheet" href="../css/style.css">
   <script src="../js/script.js" defer></script>
 </head>
+
 <body>
   <header class="entete">
-      <a href="../index.html"><img class="logo" src="../images/logo.png" width="100" heigth="33"alt=""></a>
+    <a href="../index.html"><img class="logo" src="../images/logo.png" width="120" height="40" alt="logo"></a>
+    <!--Menu burger-->
+    <button class="burger" type="button" aria-label="ouvrir le menu" aria-expanded="false"
+      aria-controls="menu-principal">
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="sr-only"><img src="../images/menuburger.png" width="55" height="55" alt="icone-burger"></a></span>
+    </button>
 
     <nav aria-label="Menu principal" class="navigations">
       <ul>
-        <li><a href="../index.html">Accueil</a></li>
-        <li><a href="cartographie.html">Cartographie</a></li>
-        <li><a href="fosse.html">Fosse pédologique</a></li>
-        <li><a href="analyses.html">Analyses du sol</a></li>
-        <li><a href="recommandation.html">Recommandation</a></li>
-        <li><a href="a-propos.html">À propos</a></li>
-        <li><a href="contact.html" aria-current="page">Contact</a></li>
+        <li><a class="bouton-nav" href="../index.html">Accueil</a></li>
+        <li><a class="bouton-nav" href="cartographie.html">Cartographie</a></li>
+        <li><a class="bouton-nav" href="fosse.html">Fosse pédologique</a></li>
+        <li><a class="bouton-nav" href="analyses.html">Analyses du sol</a></li>
+        <li><a class="bouton-nav" href="recommandation.html">Recommandation</a></li>
+        <li><a class="bouton-nav" href="a-propos.html">À propos</a></li>
+        <li><a class="bouton-nav actif" href="contact.html" aria-current="page">Contact</a></li>
       </ul>
     </nav>
   </header>
 
   <main>
+
     <!-- ===== Formulaire ===== -->
-    <h1>Contactez notre équipe</h1>
-    <P>une question sur votre sol ou une culture ? Nous sommes a votre écoute. </P>
-<form class="question" id="formulaire-question" action="/envoyer-question" method="post">
-    <label for="Nom et prenom">Nom et prénom :</label>
-    <input type="text" id="Nom et prenom" name="Nom et prenom" required>
-    <p class="confirmation" id="confirmation" aria-live="polite"></p>
-  
+    <section class="contact-section">
+      <div class="titre-contact">
+        <h1> Contactez notre équipe</h1>
+        <p>Une question sur votre sol ou une culture ? Nous sommes à votre écoute</p>
+      </div>
+      <form class="question" id="formulaire" action="/envoyer-question" method="post">
+        <!--informations personnelles-->
+        <fieldset>
+          <legend>Informations personnelles</legend>
+          <div class="grille-formulaire">
+            <div class="champ">
+              <label for="nom">Nom et Prénom:</label>
+              <input type="text" id="nom" name="nom" placeholder="Ex : Axel Junior BENE" required>
+            </div>
 
-<label for="Adress e-mail">Adress e-mail :</label>
-    <input type="text" id="Adress e-mail" name="Adress e-mail" required>
-    <p class="confirmation" id="confirmation" aria-live="polite"></p>
+            <div class="champ">
+              <label for="email">Adresse e-mail:</label>
+              <input type="email" id="email" name="email" placeholder="Ex : exemple@gmail.com" required>
+            </div>
 
-<label for="Adress e-mail">Adress e-mail :</label>
-    <input type="text" id="Adress e-mail" name="Adress e-mail" required>
-    <p class="confirmation" id="confirmation" aria-live="polite"></p>
-    
-<label for="Numéro  de téléphone">Numéro  de téléphone :</label>
-    <input type="text" id="Numéro  de téléphone" name="Numéro  de téléphone" required>
-    <p class="confirmation" id="confirmation" aria-live="polite"></p>
-<p>Information sur  votre demande</p>
+            <div class="champ">
+              <label for="telephone">Numéro de téléphone:</label>
+              <input type="tel" id="telephone" name="telephone" placeholder="Ex : +225 07 00 00 00 00">
+            </div>
 
-<label for="Votre profil">Votre profil :</label>
-    <input type="text" id="Votre profil" name="Votre profil" required>
-    <p class="confirmation" id="confirmation" aria-live="polite"></p>
+            <div class="champ">
+              <label for="profil">Votre profil :</label>
+              <select id="profil" name="profil" required>
+                <option value="">Choisir votre profil</option>
+                <option value="agriculteur">Agriculteur</option>
+                <option value="etudiant">Etudiant</option>
+                <option value="chercheur">Chercheur</option>
+                <option value="enseignant">Enseignant</option>
+                <option value="professionelle">Professionnel</option>
+                <option value="autre">Autre</option>
+              </select>
+            </div>
+          </div>
+        </fieldset>
 
-    <label for="Objet de la demande">Objet de la demande :</label>
-    <input type="text" id="Objet de la demande" name="Objet de la demande" required>
-    <p class="confirmation" id="confirmation" aria-live="polite"></p>
+        <!--information sur la demande-->
 
+        <fieldset>
+          <legend>Information sur votre demande</legend>
+          <div class="grille-formulaire">
+            <div class="champ">
+              <label for="objet">Objet de la demande :</label>
+              <select id="objet" name="objet" required>
+                <option value="">Choisir un objet</option>
+                <option value="cartographie">Cartographie par drone</option>
+                <option value="fosse">Fosse pédologique</option>
+                <option value="analyse">Analyse du sol</option>
+                <option value="recommandation">Conseil cultural</option>
+                <option value="autre">Autre demande</option>
+              </select>
+            </div>
 
-    <label for="Culture concernée">Culture concernée :</label>
-    <input type="text" id="Culture concernée" name="Culture concernée" required>
-    <p class="confirmation" id="confirmation" aria-live="polite"></p>
+            <div class="champ">
+              <label for="culture">Culture concernée</label>
+              <input type="text" id="culture" name="culture" placeholder="Ex: Maïs, manioc, tomate...">
+            </div>
 
-    <label for="Localisation de votre exploitation">Localisation de votre exploitation :</label>
-    <input type="text" id="Localisation de votre exploitation" name="Localisation de votre exploitation" required>
-    <p class="confirmation" id="confirmation" aria-live="polite"></p>
+            <div class="champ champ-large">
+              <label for="localisation">Localisation de votre exploitation :</label>
+              <input type="text" id="localisation" name="localisation" placeholder="Ex : Yamoussoukro, Côte d'Ivoire">
+            </div>
 
-    <label for="Votre message">Votre message :</label>
-    <input type="text" id="Votre message" name="Votre message" required>
-    <p class="confirmation" id="confirmation" aria-live="polite"></p>
+            <div class="champ champ-large">
+              <label for="message">Votre message :</label>
+              <textarea id="message" name="message" rows="6" placeholder="Décrivez votre demande ici..."
+                required></textarea>
+            </div>
 
+          </div>
+
+        </fieldset>
+
+        <p class="confirmation" id="confirmation" aria-live="polite"></p>
+        <div class="bouton-formulaire">
+          <button type="reset" class="bouton-annuler">
+            Effacer
+          </button>
+
+          <button type="submit" class="bouton-envoyer">
+            Envoyer ma demande
+          </button>
+        </div>
       </form>
-    
-  
-<button>Soumettre</button>
-
-<div>
-  <a href="contact.html"><img class="icone" src="../images/icone-haut.png" width="58" heigth="62" alt="">
-    </a>
-</div>
+    </section>
 
 
-
-    <!-- TODO :
-      Formulaire de contact amélioré : en plus du nom, de l'e-mail et du message,
-      ajoutez des champs utiles aux visiteurs (profil, objet de la demande,
-      culture concernée…). Chaque champ a son <label>. La validation et les
-      messages sont gérés en JavaScript (section FORMULAIRE DE CONTACT de js/script.js).
-    -->
+    </section>
+    <div class="icone">
+      <a href="contact.html"><img src="../images/icone-haut.png" width="58" height="62" alt="icone"></a>
+    </div>
   </main>
-
-  <footer class="pied">
-    <ul>
-      <li>Service utile </li>
-        <li><a href="index.html">CartoDrone </a></li>
-        <li><a href="pages/cartographie.html">Cartographie</a></li>
-        <li><a href="pages/analyses.html">Analyses du sol</a></li>
-         <li><a href="pages/contact.html">Contactez-nous </a></li>
-        <li><a href="pages/fosse.html">Fosse pédologique</a></li>
-        <li><a href="pages/recommandation.html">Recommandation</a></li>
-        <li>&copy;Axel Junior BENE </li>
-         <li>CartoDrone · Brief 3 · Décembre 2026 ·</li>
-      </ul>
+  <footer>
+    <div class="pied">
+      <p>CartoDrone · Brief 3 · Décembre 2026 · &copy; Axel Junior BENE </p>
+    </div>
   </footer>
 </body>
+
 </html>
