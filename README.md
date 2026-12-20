@@ -35,7 +35,7 @@ cartodrone/
 │   ├── fosse.html            ← la réalisation de la fosse pédologique
 │   ├── analyses.html         ← les analyses physico-chimiques du sol
 │   ├── recommandation.html   ← l'outil de recommandation de cultures
-│   ├── a-propos.html         ← vous, le contexte, les crédits
+│   ├── a-propos.html         ← moi, le contexte, les crédits
 │   └── contact.html          ← le formulaire de contact amélioré
 ├── css/
 │   └── style.css             ← UNE feuille de style pour toutes les pages
@@ -43,7 +43,7 @@ cartodrone/
 │   ├── script.js             ← UN script pour toutes les pages
 │   └── donnees.js            ← les données de l'outil : votre sol et les besoins des cultures
 ├── images/                   ← vos photos et illustrations, optimisées
-├── videos/                   ← vos capsules vidéo, compressées
+├── videos/                   ← capsules vidéo
 └── docs/
     ├── documentation-technique.md
     ├── rapport-fosse.md
