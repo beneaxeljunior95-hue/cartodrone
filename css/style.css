@@ -27,6 +27,10 @@
   --vertciel: #7ED3B1;
   --vertpure: #25674C;
   --creme: #F2E9D8;
+  --orange: #D99A20;
+  --rouge: #C83D3D;
+  --marron: #555555;
+
 
 
 
@@ -41,7 +45,7 @@
 }
 
 html {
-  scroll-behavior: smooth
+  scroll-behavior: smooth;
 }
 
 body {
@@ -468,12 +472,377 @@ a {
 }
 
 
+
+
+/*analyse du sol*/
+.contenu-analyses {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+.introduction-analyses {
+    margin-bottom: 40px;
+}
+
+.introduction-analyses h1 {
+    color: var(--noir);
+    margin-bottom: 15px;
+    text-align:center;
+  
+}
+
+.section-analyses {
+    margin-bottom: 45px;
+}
+
+.section-analyses h2 {
+    color: var(--vertpure);
+    margin-bottom: 15px;
+}
+
+.liste-methodes,
+.interpretation {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.liste-methodes article,
+.interpretation article {
+    background: var(--gris);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.liste-methodes h3,
+.interpretation h3 {
+    color: var(--vert);
+    margin-bottom: 10px;
+}
+
+.informations-parcelle {
+    background: var(--gris);
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 10px;
+}
+
+.tableau-responsive {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th,
+td {
+    padding: 14px;
+    border: 1px solid #ccc;
+    text-align: left;
+}
+
+th {
+    background: var(--vert);
+    color: var(--blanc);
+}
+
+.conclusion-analyses {
+    background: var(--gris);
+    padding: 25px;
+    border-radius: 10px;
+}
+
+
+
+
+
+/*recommandation*/
+
+.recommandation {
+  max-width: 900px;
+  margin: 35px auto;
+  padding: 25px 20px;
+  background-color: var(--fond);
+}
+
+/* ===== TITRE PRINCIPAL ===== */
+
+.recommandation 
+ .bandeau {
+  background-color: var(--vert);
+  color: var(--blanc);
+  text-align: center;
+  padding: 16px;
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 45px;
+}
+
+/* ===== INTRODUCTION ===== */
+
+.introduction-recommandation {
+  max-width: 650px;
+  margin: 0 auto 35px;
+}
+
+.introduction-recommandation h2 {
+  font-size: 30px;
+  font-weight: 600;
+  margin-bottom: 18px;
+  line-height: 1.3;
+}
+
+.introduction-recommandation p {
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* ===== CHOIX DE LA CULTURE ===== */
+
+#formulaire-culture {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 35px;
+}
+
+.selection-culture {
+  position: relative;
+  width: 100%;
+  max-width: 370px;
+}
+
+.choix-culture {
+  width: 100%;
+  padding: 15px 40px 15px 18px;
+  border: none;
+  border-radius: 30px;
+  background-color: var(--blanc);
+  color: var(--noir);
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  appearance: none;
+  cursor: pointer;
+}
+
+.fleche-selection {
+  position: absolute;
+  right: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  font-size: 12px;
+}
+
+/* ===== BOUTON RESULTAT ===== */
+
+.bouton-resultat {
+  background-color: var(--vert);
+  color: var(--blanc);
+  border: none;
+  border-radius: 3px;
+  padding: 15px 28px;
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.bouton-resultat:hover {
+  background-color: var(--vertpure);
+}
+
+.bouton-resultat:focus-visible,
+.choix-culture:focus-visible {
+  outline: 3px solid var(--vertpure);
+  outline-offset: 4px;
+}
+
+/* ===== RESULTATS ===== */
+
+.resultat {
+  margin-top: 55px;
+}
+
+.message-attente {
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.7;
+  padding: 25px;
+}
+
+/* ===== TITRE RESULTAT ===== */
+
+.titre-resultat {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto 35px;
+  padding: 14px 24px;
+  background-color: var(--vert);
+  color: var(--blanc);
+  text-align: center;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+/* ===== TEXTE RESULTAT ===== */
+
+.texte-resultat {
+  margin: 0 10px 25px;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* ===== INFORMATIONS PARCELLE ===== */
+
+.information-parcelle {
+  margin: 20px 0;
+  padding: 18px;
+  background-color: var(--blanc);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* ===== TABLEAU NUTRITIF ===== */
+
+.tableau-resultat {
+  width: 100%;
+  padding: 12px;
+  background-color: var(--blanc);
+  margin-bottom: 35px;
+}
+
+.ligne-resultat {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  align-items: center;
+  gap: 10px;
+  padding: 15px 10px;
+  font-size: 13px;
+  border-bottom: 1px solid var(--fond);
+}
+
+.ligne-resultat:last-child {
+  border-bottom: none;
+}
+
+.ligne-resultat span:nth-child(2) {
+  font-weight: 600;
+}
+
+/* ===== DIAGNOSTIC ===== */
+
+.diagnostic {
+  background-color: var(--blanc);
+  padding: 25px;
+  margin-top: 30px;
+  border-left: 5px solid var(--marron);
+}
+
+.diagnostic h3 {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.diagnostic p {
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.diagnostic-positif {
+  border-left-color: var(--vert);
+}
+
+.diagnostic-attention {
+  border-left-color: var(--orange);
+}
+
+.diagnostic-negatif {
+  border-left-color: var(--rouge);
+}
+
+/* ===== BADGE DIAGNOSTIC ===== */
+
+.statut-diagnostic {
+  display: inline-block;
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.statut-positif {
+  background-color:var(--creme);
+  color: var(--vert);
+}
+
+.statut-attention {
+  background-color: var(--orange);
+  color: var(--marron);
+}
+
+.statut-negatif {
+  background-color:var(--rouge);
+  color: var(--vertciel);
+}
+
+/* ===== PRECISIONS ===== */
+
+.precision-resultat {
+  margin-top: 20px;
+  font-size: 12px;
+  line-height: 1.7;
+  color: var(--noir);
+}
+
+/* ===== ACCESSIBILITE ===== */
+
+.visuellement-cache {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  border: 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 /*a propos*/
 .a-proposdebut {
   background-color: var(--vertpure);
   color: var(--blanc);
-  text-align: center;
-  margin-bottom: 15px;
+  margin-bottom: 20px;
   padding: 70px 30px;
 
 }
@@ -482,12 +851,16 @@ a {
   font-size: 56px;
   font-family: 'inter';
   font-weight: bold;
+  text-align: center;
+
 }
 
-.a-proposdebut p {
+.a-proposdebut p{
   font-size: 24px;
-  max-width: 1200px;
+  max-width: 1200px;  
   font-family: 'inter';
+ text-align: center;
+ margin-left:100px;
 }
 
 .sommes-nous {
@@ -737,14 +1110,14 @@ a {
   color: var(--blanc);
 }
 
-.bouton-envoyer :hover {
-  background-color: var(--vertciel);
+.bouton-envoyer:hover {
+  background-color: var(--noir);
 }
 
 .confirmation {
   font-weight: bold;
   margin-top: 15px;
-  color: var(--vertciel);
+  color: var(--noir);
 }
 
 
@@ -967,6 +1340,7 @@ a-proposdebut{
 
 .a-proposdebut p{
    font-size:18px;
+   margin-left:0;
 }
 
 .grille-apprentissage{

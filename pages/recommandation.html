@@ -13,7 +13,7 @@
   <script src="../js/script.js" defer></script>
 </head>
 
-<body>
+<body id="haut">
   <header class="entete">
     <a href="../index.html"><img class="logo" src="../images/logo.png" width="120" height="40" alt="logo"></a>
     <!--Menu burger-->
@@ -36,53 +36,78 @@
       </ul>
     </nav>
   </header>
+   <!-- ===== CONTENU PRINCIPAL ===== -->
+
   <main>
-    </section>
-    <h1>Outil de recommandation de cultures</h1>
-    <div class="titre_recommandation">
-      <h1>Quelle culture pour votre sol ?</h1>
-    </div>
-    <div class="blocs_outil">
-      <article class="bloc_outil">
-        <p class="intro_recommandation">Choississez une culture et l'outil vous dira si elle peut réussir dans ce sol en
-          fonction des besoins de la culture et ce qu'il faut apporter</p>
-        <label for="choix_culture">Choisissez une culture</label>
-        <select class="choix_culture">
-          <option value="">Choisissez une culture</option>
-          <option value="mais">Maïs</option>
-          <option value="tomate">Tomate</option>
-          <option value="gombo">Gombo</option>
-          <option value="aubergine">Aubergine</option>
-          <option value="laitue">Laitue</option>
-        </select>
-        <p>Résultat de votre choix</p>
-        <p class="verdict">Exemple: le maïs est adapté</p>
-        <div class="nutriments">
-          <p>La quantité de nutriments dont votre culture a besoin pour mieux produire</p>
-          <section class="nutriments1">
-            <p>Nutriments</p>
-            <div>
-              <p>Azote</p>
-            </div>
-            <div>
-              <p>Phosphore</p>
-            </div>
-            <div>
-              <p>Potassium</p>
-              <div>
-                <p>Urée</p>
-              </div>
-            </div>
+    <section class="bloc outil recommandation">
+
+      <h1 class="bandeau">
+        Outil de recommandation des cultures
+      </h1>
+
+      <!-- PRESENTATION -->
+
+      <div class="introduction-recommandation">
+
+        <h2>Quelle culture pour votre sol ?</h2>
+
+        <p>
+          Choisissez une culture pour découvrir si elle peut
+          réussir dans les conditions actuelles de votre sol
+          et connaître les éléments nutritifs à apporter
+          pour améliorer sa production.
+        </p>
+
+      </div>
+
+
+      <!-- CHOIX DE LA CULTURE -->
+
+      <form id="formulaire-culture">
+
+        <div class="selection-culture">
+
+          <label for="culture" class="visuellement-cache">
+            Choisissez une culture
+          </label>
+
+          <select id="culture" class="choix-culture" required>
+
+            <option value="">Choisissez une culture</option>
+
+          </select>
+
+          <span class="fleche-selection" aria-hidden="true">
+          </span>
+
         </div>
-        </section>
-        <section class="quantite">
-          <p>Quantité de nutriments</p>
-        </section>
-      </article>
-    </div>
-    <a href="recommandation.html"><img class="icone" src="../images/icone-haut.png" width="58" height="62" alt="">
-    </a>
-    </div>
+
+        <button type="submit" class="bouton-resultat">
+          Résultat de votre choix
+        </button>
+
+      </form>
+
+
+      <!-- AFFICHAGE DES RESULTATS -->
+
+      <section class="resultat"
+        id="resultat"
+        aria-live="polite"
+        aria-atomic="true">
+
+        <p class="message-attente">
+          Sélectionnez une culture pour découvrir
+          son diagnostic et ses besoins nutritifs.
+        </p>
+
+      </section>
+
+    </section>
+
+   <div class="icone">
+       <a href="#haut"><img src="../images/icone-haut.png" width="58" height="62" alt="Retour en haut de la page"></a>
+      </div>
   </main>
   <footer>
     <div class="pied">

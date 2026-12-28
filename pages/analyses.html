@@ -12,7 +12,7 @@
   <script src="../js/script.js" defer></script>
 </head>
 
-<body>
+<body id="haut">
   <header class="entete">
     <a href="../index.html"><img class="logo" src="../images/logo.png" width="120" height="40" alt="logo"></a>
     <!--Menu burger-->
@@ -36,29 +36,208 @@
     </nav>
   </header>
 
-  <main>
-    <section class="analyse-sol">
-      <h1>Analyses du sol</h1>
-      <p>L'<strong>analyse du sol </strong>consiste à étudier les propriétés physiques, chimiques et biologiques d'un
-        échantillon de sol afin de déterminer sa qualité, <br>
-        sa fertilité et son aptitude à accueillir une culture agricole.</p>
-    </section>
+<main class="contenu-analyses">
 
-    <section class="physico-chimiques">
-      <h2>analyses physico-chimiques de nos échantillons</h2>
-      <h3>Méthode :</h3>
-      <P></P>
-      <h3>Résultats:</h3>
-      <P></P>
-      <h3>Interprétation:</h3>
-      <P></P>
-    </section>
+        <!-- introduction -->
+        <section class="introduction-analyses">
+            <h1>Analyses du sol</h1>
 
-    <div class="icone">
-      <a href="analyses.html"><img class="icone" src="../images/icone-haut.png" width="58" heigth="62" alt="">
-      </a>
+            <p>
+                L'analyse du sol consiste à étudier les propriétés physiques,
+                chimiques et biologiques d'un échantillon de sol afin de
+                déterminer sa qualité, sa fertilité et son aptitude à accueillir
+                une culture agricole.
+            </p>
+        </section>
+
+        <!-- methode -->
+        <section class="section-analyses">
+            <h2>Méthode d'analyse</h2>
+
+            <p>
+                Les analyses physico-chimiques sont réalisées à partir
+                d'échantillons de sol prélevés sur la parcelle.
+                Les échantillons sont préparés puis analysés selon
+                différentes méthodes de laboratoire.
+            </p>
+
+            <div class="liste-methodes">
+
+                <article>
+                    <h3>pH du sol</h3>
+                    <p>Méthode potentiométrique avec un pH-mètre.</p>
+                </article>
+
+                <article>
+                    <h3>Azote</h3>
+                    <p>Méthode Kjeldahl.</p>
+                </article>
+
+                <article>
+                    <h3>Phosphore</h3>
+                    <p>Méthode d'extraction Bray-1 et dosage colorimétrique.</p>
+                </article>
+
+                <article>
+                    <h3>Potassium</h3>
+                    <p>Extraction à l'acétate d'ammonium et dosage au photomètre.</p>
+                </article>
+
+                <article>
+                    <h3>Matière organique</h3>
+                    <p>Méthode Walkley-Black.</p>
+                </article>
+
+                <article>
+                    <h3>Texture</h3>
+                    <p>Méthode de Bouyoucos.</p>
+                </article>
+
+                <article>
+                    <h3>Densité apparente</h3>
+                    <p>Méthode du cylindre de volume connu.</p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- resultats-->
+        <section class="section-analyses">
+
+            <h2>Résultats des analyses</h2>
+
+            <p>
+                Les résultats ci-dessous présentent les caractéristiques
+                physico-chimiques de l'échantillon de la parcelle DFS.
+            </p>
+
+            <div class="informations-parcelle">
+                <p><strong>Parcelle :</strong> parcelle-DFS</p>
+                <p><strong>Surface :</strong> 1 hectare</p>
+                <p><strong>Profondeur :</strong> 120 cm</p>
+            </div>
+
+            <div class="tableau-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Paramètres</th>
+                            <th>Résultats</th>
+                            <th>Unités</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>pH eau</td>
+                            <td>6,2</td>
+                            <td>-</td>
+                        </tr>
+
+                        <tr>
+                            <td>Azote (N)</td>
+                            <td>45</td>
+                            <td>kg N/ha</td>
+                        </tr>
+
+                        <tr>
+                            <td>Phosphore (P₂O₅)</td>
+                            <td>35</td>
+                            <td>kg P₂O₅/ha</td>
+                        </tr>
+
+                        <tr>
+                            <td>Potassium (K₂O)</td>
+                            <td>90</td>
+                            <td>kg K₂O/ha</td>
+                        </tr>
+
+                        <tr>
+                            <td>Matière organique</td>
+                            <td>2,0</td>
+                            <td>%</td>
+                        </tr>
+
+                        <tr>
+                            <td>Texture</td>
+                            <td>Sablo-limoneuse</td>
+                            <td>-</td>
+                        </tr>
+
+                        <tr>
+                            <td>Densité apparente</td>
+                            <td>1,40</td>
+                            <td>t/m³</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+
+        <!-- interpretation -->
+        <section class="section-analyses">
+
+            <h2>Interprétation des résultats</h2>
+
+            <div class="interpretation">
+
+                <article>
+                    <h3>pH du sol : 6,2</h3>
+                    <p>
+                        Le sol présente un caractère légèrement acide.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Éléments nutritifs</h3>
+                    <p>
+                        Les teneurs en azote, phosphore et potassium
+                        constituent des indicateurs à prendre en compte
+                        dans l'évaluation de la fertilité du sol.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Matière organique : 2 %</h3>
+                    <p>
+                        La matière organique contribue à la structure,
+                        à la rétention d'eau et à la fertilité du sol.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Texture : sablo-limoneuse</h3>
+                    <p>
+                        Cette texture associe des particules de sable
+                        et de limon. Elle influence le drainage et
+                        la capacité de rétention en eau.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- conclusion-->
+        <section class="section-analyses conclusion-analyses">
+
+            <h2>Conclusion</h2>
+
+            <p>
+                Les résultats obtenus permettent de caractériser
+                les propriétés physico-chimiques de la parcelle DFS.
+                Ces informations constituent une base pour évaluer
+                la fertilité du sol et orienter le choix des cultures
+                ainsi que les recommandations de fertilisation.
+            </p>
+
+        </section>
+<div class="icone">
+    <a href="#haut"><img src="../images/icone-haut.png" width="58" height="62" alt="Retour en haut de la page"></a>
     </div>
-  </main>
+
+    </main>
   <footer>
     <div class="pied">
       <p>CartoDrone · Brief 3 · Décembre 2026 · &copy; Axel Junior BENE </p>

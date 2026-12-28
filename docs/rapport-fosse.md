@@ -48,5 +48,10 @@
 *Chaque photo avec une légende.*
 
 ## Sources
+- cours de pedologie
+- FAO – Soil and Water : texture et structure des sols.
+- Danforth Center – Soil Texture (PDF) : illustrations des textures sableuse, limoneuse et argileuse.
+- Colorado State University – Estimating Soil Texture : identification des textures.
+- Wikimedia Commons – Échantillons de sols : photographie comparative de plusieurs textures.
 
 *Cours, fiches techniques, sites consultés.*
